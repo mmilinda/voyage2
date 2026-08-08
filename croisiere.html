@@ -1,65 +1,91 @@
-<!Doctype HTML>
-  <HTML>
-    <head>
-      <title>Croisière</title>
-      <meta charset="utf-8"/>
-      <link rel= "stylesheet" href="Style.css"/>
-
-    </head>
-    <body align=center bgcolor="white">
-        
-              <center>
-    <h1>CROISIÈRE DE RÊVE </h1>
-</center>
-     <marquee><font color="gray"><h3>Vacances Paradisiaques </h3></marquee></font>
-        <center>
-    	  <img src="img7.jpg" alt="img7" align="center">
-    	  <p><i> Reservez en toute confiance pour profiter des vacances mémorables</i></p></center>
-    	<div id="centre">
-    		<div class="tall">
-    			<table align="center">
-    			<tr>
-    				 <td>Ville</td>
-                    <td>
-                         <select name="Ville">
-                        <option>Londres</option>
-                         <option>New York</option>
-                         <option>Paris</option>
-                         <option>Sydney</option>
-                         <option>Berlin</option>
-                         <option>Pekin</option>
-                         <option>Madrid</option>
-                         <option>Montréal</option>
-                         <option>Lisbone</option>
-                         <option>Amsterdam</option>
-                         <option>Rome</option>
-                         <option>Venise</option>
-                         <option>Milan</option>
-                         <option>Dublin</option>
-                         </select>
-                    </td> 
-    				<tr>
-    				<td>Départ:</td>
-    				<td> <input type="date" name=""/></td>
-    			</tr>
-    			<tr>
-    				<td>Durée du séjour: </td>
-    				<td><input type = "text" name="V" value = ""/></td>
-    				</tr>
-    				<tr>
-    					<td>Nombre de personnes: </td>
-    					<td><input type="text" name=""></td>
-    				</tr>
-    				<tr align="center">
-    					<td>
-    						<input type="submit" value="VALIDER" name="valider">
-    			            <input type="reset" value="REINITIALISER" name="rein">
-    					</td>
-    				</tr>
-                </table>
-            </form>
-
-    		</div>
-    </div>
-    </body>
-</HTML>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8">
+	<title>Croisière</title>
+	<link rel="stylesheet" href="Style.css"/>
+	<link rel="stylesheet" type="text/css" href="voyage.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+	<link rel="stylesheet" href="fontawesome-free-5.15.3-web/fontawesome-free-5.15.3-web/css/all.min.css">
+	<script src="https://kit.fontawesome.com/405d1d7233.js" crossorigin="anonymous"></script>
+</head>
+<body align="center" bgcolor="white">
+	<div class="entete">
+		<img src="log.jpg" alt="logo" width="5%" align="left">
+		<br>
+		<input type="reset" name="lg" value="Gérer ma réservation">&nbsp;&nbsp;&nbsp;
+		<i class="far fa-user" style="color: white"></i><a href="">&nbsp;&nbsp;<font color="white">Mon compte | Mes voyages</font></a>&nbsp;&nbsp;&nbsp;
+		<a href="A PROPOS DE NOUS.html"> <i><font color="white">Qui sommes-nous ?</font></i></a>
+	</div>
+	<div class="menu">
+		<nav class="navigation">
+			<ul>
+				<a href="index.html"><li>Accueil</li></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="Vol.html"><li>Vol</li></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="Hotels.html"><li>Hotels</li></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="Vol+Hotel.html"><li>Vol+Hotel</li></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="sejour.html"><li>Séjour</li></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="Visites.html"><li>Visite virtuelle des destinations</li></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="Idées voyages.html"><li>Idées voyage</li></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="croisiere.html"><li>Croisière</li></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="VOL LOW COST.html"><li>Vol low cost</li></a>
+			</ul>
+		</nav>
+	</div>
+	<center>
+		<h1>CROISIÈRE DE RÊVE</h1>
+	</center>
+	<marquee><font color="gray"><h3>Vacances Paradisiaques</h3></font></marquee>
+	<center>
+		<img src="img7.JPG" alt="img7" align="center">
+		<p><i>Réservez en toute confiance pour profiter de vacances mémorables</i></p>
+	</center>
+	<div id="centre">
+		<div class="tall">
+			<form>
+				<table align="center">
+					<tr>
+						<td>Ville:</td>
+						<td>
+							<select name="Ville">
+								<option>Londres</option>
+								<option>New York</option>
+								<option>Paris</option>
+								<option>Sydney</option>
+								<option>Berlin</option>
+								<option>Pékin</option>
+								<option>Madrid</option>
+								<option>Montréal</option>
+								<option>Lisbonne</option>
+								<option>Amsterdam</option>
+								<option>Rome</option>
+								<option>Venise</option>
+								<option>Milan</option>
+								<option>Dublin</option>
+							</select>
+						</td>
+					</tr>
+					<tr>
+						<td>Départ:</td>
+						<td><input type="date" name=""/></td>
+					</tr>
+					<tr>
+						<td>Durée du séjour:</td>
+						<td><input type="text" name="V" value=""/></td>
+					</tr>
+					<tr>
+						<td>Nombre de personnes:</td>
+						<td><input type="text" name=""></td>
+					</tr>
+					<tr align="center">
+						<td colspan="2">
+							<input type="button" value="VALIDER" name="valider">
+							<input type="reset" value="REINITIALISER" name="rein">
+						</td>
+					</tr>
+				</table>
+			</form>
+		</div>
+	</div>
+</body>
+</html>
